@@ -1,0 +1,26 @@
+{
+  "name": "vue-food-animation",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": "^20.19.0 || >=22.12.0"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "build:prod": "node scripts/build-and-fix.js",
+    "preview": "vite preview",
+    "deploy": "npm run build:prod && wrangler pages deploy dist"
+  },
+  "dependencies": {
+    "vue": "^3.5.18"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^6.0.1",
+    "terser": "^5.43.1",
+    "vite": "^7.0.6",
+    "vite-plugin-vue-devtools": "^8.0.0",
+    "wrangler": "^4.29.1"
+  }
+}
