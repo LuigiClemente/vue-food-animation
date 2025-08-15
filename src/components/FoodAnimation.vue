@@ -6,11 +6,11 @@
       <div class="router-view">
         <div class="gallery" name="the Gallery">
           <!-- Primary animation canvas -->
-          <div id="container">
+          <div class="container" id="container">
             <canvas
               ref="animationCanvas"
               style="background: rgb(255, 250, 250) 0% 0% / contain"
-              width="1536"
+              width="100%"
               height="703">
             </canvas>
           </div>
@@ -656,6 +656,7 @@ canvas {
 .controls {
   position: absolute;
   bottom: 20px;
+  display: none;
   left: 50%;
   transform: translateX(-50%);
   z-index: 1000;

@@ -23,7 +23,7 @@ html, body, #app {
   background-color: #000;
 }
 
-#app {
+/* #app {
   position: fixed;
   top: 0;
   left: 0;
@@ -32,5 +32,8 @@ html, body, #app {
   display: flex;
   justify-content: center;
   align-items: center;
-}
+} */
+ #app {
+ overflow: visible;
+} 
 </style>
