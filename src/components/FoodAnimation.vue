@@ -37,12 +37,12 @@
     </div>
     
     <!-- Debug info -->
-    <div class="debug-info" v-if="showDebug">
+    <!-- <div class="debug-info" v-if="showDebug">
       <div>Scripts loaded: {{ scriptsLoaded }}</div>
       <div>Animation initialized: {{ animationInitialized }}</div>
       <div>Canvas ready: {{ canvasReady }}</div>
       <div>Window.app: {{ windowApp }}</div>
-    </div>
+    </div> -->
   </div>
 </template>
 
@@ -622,7 +622,7 @@ export default {
 .food-animation-container {
   width: 100%;
   height: 100vh;
-  background-color: #000;
+  background-color: #ffffff00;
   position: relative;
   overflow: hidden;
 }
